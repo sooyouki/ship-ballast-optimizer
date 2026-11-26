@@ -51,7 +51,7 @@ pip install -r requirements.txt
 데이터 CSV는 용량 때문에 저장소에 넣지 않았습니다 (`train_sobol.csv` 하나가 140 MB 정도).
 둘 중 하나로 준비하면 됩니다.
 
-### 방법 A. 전달받은 데이터 사용 (권장)
+### 방법 A. 전달받은 데이터 사용
 
 `ballast_datasets.zip` 을 저장소 루트에서 풀면 `sampling/datasets/` 에 아래 파일이 들어갑니다.
 
@@ -68,7 +68,7 @@ unzip ballast_datasets.zip -d .
 
 같은 폴더의 `*_build.json` 에 각 파일의 md5가 있어서 같은 데이터인지 확인할 수 있습니다.
 
-### 방법 B. Toy LC로 직접 생성
+### 방법 B. Toy LC로 직접 생성 (가지고 계신 데이터 사용)
 
 ```bash
 python -m sampling.make_inputs      # sampling/toylc_inputs/ 에 입력 CSV 5개 생성
@@ -100,7 +100,7 @@ cp <받은 위치>/limits.private.json .
 
 ## 4. 실행
 
-### GPR만 빠르게 돌려보기
+### 특정 모델만 빠르게 돌려보기 (GPR만)
 
 ```bash
 python -m forward.run --models gpr --seeds 0-2 --tag gpr_try
