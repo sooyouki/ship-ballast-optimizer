@@ -1,0 +1,17 @@
+{
+  "files": {
+    "test_random.csv": {
+      "input_md5": "ed5eac5690008f62fec9e630a2e5f1cf",
+      "output_md5": "7565097c1d4f81b41f1822327c751639",
+      "rows_in": 2000,
+      "rows_out": 2000,
+      "only_in_input": 0,
+      "only_in_output": 0
+    }
+  },
+  "created": "2026-11-24T04:11:30",
+  "rows": 2000,
+  "dropped_nan_inf": 0,
+  "reps": 1,
+  "md5": "c6365889e13153232fd2f831600e8803"
+}

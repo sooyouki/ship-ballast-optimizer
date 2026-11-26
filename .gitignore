@@ -1,0 +1,22 @@
+# 비공개 기준값: 저장소에 올리지 않고 따로 전달
+limits.private.json
+
+# 데이터 압축본 (저장소 밖으로 따로 전달)
+ballast_datasets.zip
+
+# 데이터 (용량이 커서 별도 전달, README 참고)
+sampling/toylc_inputs/*.csv
+sampling/toylc_outputs/*.csv
+sampling/datasets/*.csv
+
+# 실험 결과 (각자 돌린 결과는 로컬에만)
+forward/results/*/
+
+# 환경
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/
+.vscode/
+.idea/

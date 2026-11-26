@@ -1,0 +1,17 @@
+{
+  "files": {
+    "pilot_random.csv": {
+      "input_md5": "57000a250e0585be3811c29370df06c3",
+      "output_md5": "cd4f637203b88c383cc6d288324195d9",
+      "rows_in": 100000,
+      "rows_out": 100000,
+      "only_in_input": 0,
+      "only_in_output": 0
+    }
+  },
+  "created": "2026-11-24T04:11:22",
+  "rows": 100000,
+  "dropped_nan_inf": 0,
+  "reps": 10,
+  "md5": "bcc98f825b8dd865d62d2a12004e45cb"
+}

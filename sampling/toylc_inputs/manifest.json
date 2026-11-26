@@ -1,0 +1,113 @@
+{
+  "datasets": {
+    "pilot_random": {
+      "design": "random",
+      "reps": 10,
+      "rows_per_rep": 10000,
+      "seeds": [
+        20000,
+        20001,
+        20002,
+        20003,
+        20004,
+        20005,
+        20006,
+        20007,
+        20008,
+        20009
+      ],
+      "uniformity_rep0_first1024": {
+        "d1": 0.026848312953380735,
+        "cd2_2d": 0.00035003347652703964,
+        "min_dist": 1.9526548489439637
+      },
+      "files": {
+        "pilot_random.csv": {
+          "rows": 100000,
+          "md5": "57000a250e0585be3811c29370df06c3"
+        }
+      }
+    },
+    "train_sobol": {
+      "design": "sobol",
+      "reps": 30,
+      "rows_per_rep": 10000,
+      "seeds": [
+        10000,
+        10001,
+        10002,
+        10003,
+        10004,
+        10005,
+        10006,
+        10007,
+        10008,
+        10009,
+        10010,
+        10011,
+        10012,
+        10013,
+        10014,
+        10015,
+        10016,
+        10017,
+        10018,
+        10019,
+        10020,
+        10021,
+        10022,
+        10023,
+        10024,
+        10025,
+        10026,
+        10027,
+        10028,
+        10029
+      ],
+      "uniformity_rep0_first1024": {
+        "d1": 0.0009758509221976086,
+        "cd2_2d": 7.651840750443339e-06,
+        "min_dist": 1.8876798032043764
+      },
+      "files": {
+        "train_sobol_part01.csv": {
+          "rows": 100000,
+          "md5": "c0dbfc0edbe7bc36c6e57e92e3382710"
+        },
+        "train_sobol_part02.csv": {
+          "rows": 100000,
+          "md5": "d97e6e1943b5222c3f7c44a2a13c2516"
+        },
+        "train_sobol_part03.csv": {
+          "rows": 100000,
+          "md5": "8e36f4dfb2f3a0d3b5f1f88e36b4683c"
+        }
+      }
+    },
+    "test_random": {
+      "design": "test",
+      "reps": 1,
+      "rows_per_rep": 2000,
+      "seeds": [
+        90000
+      ],
+      "uniformity_rep0_first1024": {
+        "d1": 0.028009635865087517,
+        "cd2_2d": 0.0004020107546238738,
+        "min_dist": 2.0473272941057337
+      },
+      "files": {
+        "test_random.csv": {
+          "rows": 2000,
+          "md5": "ed5eac5690008f62fec9e630a2e5f1cf"
+        }
+      }
+    }
+  },
+  "created": "2026-11-24T03:58:05",
+  "input_space": "59 tanks, each 0~100 % PCT, independent (guideline 3.1)",
+  "versions": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1"
+  }
+}

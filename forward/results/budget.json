@@ -1,0 +1,12 @@
+{
+  "N": 5000,
+  "budgets": [
+    2500,
+    5000,
+    10000
+  ],
+  "in_target": false,
+  "pilot_mean_success_at_N": 0.02505,
+  "interpolated_n_for_75pct": null,
+  "rule": "2N <= 10,000 을 만족하는 측정 지점 중 평균 성공률이 70~80% 안에 들고 75%에 가장 가까운 n.\n            구간 안에 드는 n 이 없으면 구간에 가장 가까운 n 을 고르고 in_target=false 로 표시한다."
+}

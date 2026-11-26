@@ -1,0 +1,16 @@
+{
+  "src_input": "doe_100k.csv",
+  "src_input_md5": "8197d1ddf82cd2ffe32a4aa2cdedb03d",
+  "src_output": "doe_100k_calculated.csv",
+  "src_output_md5": "f9c2da562b1b4a380c6a842e911ecfae",
+  "seed": 90001,
+  "rows": 5000,
+  "condition_counts": {
+    "FLD": 1000,
+    "FLA": 1000,
+    "BLD": 1000,
+    "BLA": 1000,
+    "PRT": 1000
+  },
+  "md5": "540efe906ee7a750583bbb9199086bba"
+}

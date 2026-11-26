@@ -1,0 +1,100 @@
+{
+  "updated": "2026-11-24T10:06:58",
+  "dataset": "train_sobol",
+  "budgets": [
+    2500,
+    5000,
+    10000
+  ],
+  "N": 5000,
+  "fixed_data": false,
+  "models": [
+    "gpr",
+    "lasso",
+    "lightgbm",
+    "mlp",
+    "ridge",
+    "stacking",
+    "svr"
+  ],
+  "success_tol": {
+    "draft": 0.1,
+    "trim": 0.1,
+    "heel": 0.3
+  },
+  "inner_val_frac": 0.2,
+  "tests": [
+    "test",
+    "ops"
+  ],
+  "hyperparameters": {
+    "lightgbm": {
+      "learning_rate": 0.05,
+      "num_leaves": 31,
+      "min_child_samples": 20,
+      "subsample": 0.8,
+      "subsample_freq": 1,
+      "colsample_bytree": 0.8,
+      "reg_lambda": 0.0,
+      "verbose": -1,
+      "max_trees": 5000,
+      "early_stop": 100,
+      "tree_count": "inner-val early stopping, then refit on all training data"
+    },
+    "ridge": {
+      "alphas": "logspace(-4,4,17)",
+      "selection": "LOO-CV per output (RidgeCV)"
+    },
+    "lasso": {
+      "alphas": "logspace(-5,0,50)",
+      "selection": "5-fold CV per output (LassoCV)"
+    },
+    "mlp": {
+      "hidden_layer_sizes": [
+        128,
+        128
+      ],
+      "activation": "relu",
+      "solver": "adam",
+      "learning_rate_init": 0.001,
+      "alpha": 0.0001,
+      "max_iter": 2000,
+      "early_stopping": true,
+      "validation_fraction": 0.2,
+      "n_iter_no_change": 30,
+      "batch_size": 128
+    },
+    "gpr": {
+      "kernel": "C*RBF(ARD)+White",
+      "hp_opt_subset": 500,
+      "normalize_y": true
+    },
+    "svr": {
+      "kernel": "rbf",
+      "gamma": "scale",
+      "C_grid": [
+        1.0,
+        10.0,
+        100.0
+      ],
+      "epsilon": 0.01,
+      "selection": "inner-val per output, then refit"
+    },
+    "stacking": {
+      "base": [
+        "ridge",
+        "lgbm(1000 trees)",
+        "svr(C=10)"
+      ],
+      "final": "RidgeCV",
+      "cv": 5
+    },
+    "rf": {
+      "n_estimators": 300,
+      "max_features": 0.3333333333333333,
+      "min_samples_leaf": 1
+    }
+  },
+  "machine": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+  "python": "3.13.5"
+}

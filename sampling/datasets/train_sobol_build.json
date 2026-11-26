@@ -1,0 +1,33 @@
+{
+  "files": {
+    "train_sobol_part01.csv": {
+      "input_md5": "c0dbfc0edbe7bc36c6e57e92e3382710",
+      "output_md5": "8329d012acf193abb1036739060a3e70",
+      "rows_in": 100000,
+      "rows_out": 100000,
+      "only_in_input": 0,
+      "only_in_output": 0
+    },
+    "train_sobol_part02.csv": {
+      "input_md5": "d97e6e1943b5222c3f7c44a2a13c2516",
+      "output_md5": "2eff7d71901524998faefb91018ec4fc",
+      "rows_in": 100000,
+      "rows_out": 100000,
+      "only_in_input": 0,
+      "only_in_output": 0
+    },
+    "train_sobol_part03.csv": {
+      "input_md5": "8e36f4dfb2f3a0d3b5f1f88e36b4683c",
+      "output_md5": "6875555f3df1689c6f594b726e1aa3af",
+      "rows_in": 100000,
+      "rows_out": 100000,
+      "only_in_input": 0,
+      "only_in_output": 0
+    }
+  },
+  "created": "2026-11-24T04:11:30",
+  "rows": 300000,
+  "dropped_nan_inf": 0,
+  "reps": 30,
+  "md5": "1d5c77b4c6cf3540e86f670dc5b4c07b"
+}
